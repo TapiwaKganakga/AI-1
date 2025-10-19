@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home | Mini E-Learning</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Mini E-Learning Platform</h1>
+    <div>
+      <span id="welcome"></span>
+      <button onclick="window.location.href='login.html'">Login / Sign Up</button>
+    </div>
+  </header>
+
+  <main id="course-list"></main>
+
+  <script src="script.js"></script>
+  <script>
+    renderCourses(); // render from script.js
+    displayUser();
+  </script>
+</body>
+</html>
